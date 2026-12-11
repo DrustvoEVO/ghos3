@@ -399,8 +399,17 @@ html,
         display: grid;
         grid-template-columns: 1fr;
     }
+    .ghos3-hero-title {
+        grid-template-columns: 3fr 2fr;
+        align-items: center;
+    }
     .ghos3-hero-title-text {
-        font-size: 6rem;
+        font-size: 11vw;
+        line-height: 1;
+    }
+    .ghos3-hero-drawing {
+        min-width: 0;
+        margin-left: 0;
     }
 }
 
