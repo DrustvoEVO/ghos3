@@ -6,12 +6,13 @@ import "../css/index.css";
 // Import JS
 import menuOpen from "./menuOpen";
 import infiniteScroll from "./infiniteScroll";
+import carousel from "./carousel";
 
 
 // Call the menu and infinite scroll functions
 menuOpen();
+carousel();
 infiniteScroll();
-
 
 // Handlebars helpers
 

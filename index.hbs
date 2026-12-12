@@ -194,12 +194,17 @@
                     Beyond science popularization, we aim to create a <strong>global network</strong> of high school students, young scientists and social entrepreneurs who are committed to building knowledge-based societies. We see the Summer School of Science as a platform for personal growth. Our community builds on itself – every new generation can lean on its predecessors to ensure the continuation of this volunteer-based project. Former participants often go on to become mentors themselves and stay involved by supporting the School in various ways. Thus, even after the event itself is over, the School continues to encourage and nurture leadership skills in young people. By bringing together young leaders from different cultures, we hope to provide a model for similar projects in other countries.
                 </p>
             </div>
-            <div class="ghos3-recommendation">
-                {{#get "posts" filter="tags:recommendation"}}
-                {{#foreach posts}}
-                    {{> "recommendation"}}
-                {{/foreach}}
-                {{/get}}
+            <div class="ghos3-recommendation ghos3-carousel">
+                <div class="ghos3-carousel-slides">
+                    {{#get "posts" filter="tags:recommendation+featured:true" limit="4"}}
+                    {{#foreach posts}}
+                        <div class="ghos3-carousel-slide{{#if @first}} is-active{{/if}}">
+                            {{> "recommendation"}}
+                        </div>
+                    {{/foreach}}
+                    {{/get}}
+                </div>
+                <div class="ghos3-carousel-dots"></div>
             </div>
         </section>
 
