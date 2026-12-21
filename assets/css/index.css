@@ -840,3 +840,30 @@ cite.ghos3-quote-author:before {content: "\2015  "}
         }
     }
 }
+
+/* Archive Subpage
+/* ---------------------------------------------------------- */
+
+.ghos3-archive-header {
+    margin-bottom: 2rem;
+}
+
+.ghos3-archive-title {
+    font-size: 5rem;
+}
+
+.ghos3-archive-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.ghos3-archive-item {
+    display: block;
+}
+
+@media (max-width: 700px) {
+    .ghos3-archive-list {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,29 @@
+{{!< default}}
+
+{{#post}}
+<article class="ghos3-article {{post_class}}">
+    <div class="ghos3-container ghos3-archive-container">
+
+        <header class="ghos3-archive-header">
+            <h1 class="ghos3-archive-title">{{title}}</h1>
+        </header>
+
+        <section class="ghos3-archive-list">
+            {{#get "pages" filter="tag:camp" order="published_at desc" limit="all"}}
+            {{#match pages.length "=" 0}}
+                <p>Coming soon...</p>
+            {{/match}}
+            {{#foreach pages}}
+                <a class="ghos3-archive-item" href="{{url}}">
+                    <div class="ghos3-summary-tile hoverable">
+                        <h2 class="ghos3-archive-item-title">{{title}}</h2>
+                        <p>{{excerpt}}</p>
+                    </div>
+                </a>
+            {{/foreach}}
+            {{/get}}
+        </section>
+
+    </div>
+</article>
+{{/post}}
